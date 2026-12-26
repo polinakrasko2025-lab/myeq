@@ -1,0 +1,100 @@
+﻿Шведская гора
+  фото: media/places/seed_01_1.jpg
+  фото: media/places/seed_01_2.jpg
+  фото: media/places/seed_01_3.jpg
+  видео: не добавлено
+
+Волковысское Замчище
+  фото: media/places/seed_02_1.jpg
+  фото: media/places/seed_02_2.jpg
+  фото: media/places/seed_02_3.jpg
+  видео: не добавлено
+
+Муравельник
+  фото: media/places/seed_03_1.png
+  фото: media/places/seed_03_2.png
+  видео: не добавлено
+
+Кремнедобывающие шахты
+  фото: media/places/seed_04_1.jpg
+  фото: media/places/seed_04_2.jpg
+  фото: media/places/seed_04_3.jpg
+  видео: https://youtu.be/N3vfxTXjlIw?feature=shared
+
+Красносельские меловые карьеры («Белорусские Мальдивы»)
+  фото: media/places/seed_05_1.jpg
+  фото: media/places/seed_05_2.jpg
+  фото: media/places/seed_05_3.jpg
+  фото: media/places/seed_05_4.jpg
+  фото: media/places/seed_05_5.png
+  фото: media/places/seed_05_6.png
+  фото: media/places/seed_05_7.png
+  видео: https://youtu.be/znykDgNFlZQ?si=PbwZ2aQoHibclgVc
+
+Река Россь
+  фото: media/places/seed_06_1.jpg
+  фото: media/places/seed_06_2.jpg
+  видео: не добавлено
+
+Республиканский биологический заказник «Замковый лес»
+  фото: media/places/seed_07_1.jpg
+  фото: media/places/seed_07_2.jpg
+  фото: media/places/seed_07_3.jpg
+  фото: media/places/seed_07_4.jpg
+  видео: не добавлено
+
+Волповское (Волпянское) водохранилище
+  фото: media/places/seed_09_1.png
+  фото: media/places/seed_09_2.png
+  видео: https://vt.tiktok.com/ZStenmfYW/
+
+Водохранилище «Дамба» (Волковысское водохранилище)
+  фото: media/places/seed_11_1.png
+  фото: media/places/seed_11_2.png
+  видео: https://vt.tiktok.com/ZStenmhu3/
+
+Родник у водохранилища «Дамба»
+  фото: media/places/photo_5233602183905878707_x.jpg
+  фото: media/places/photo_5233602183905878708_y.jpg
+  фото: media/places/photo_5233602183905878709_y.jpg
+  видео: не добавлено
+
+Родник в лесу у деревни Бискупцы
+  фото: media/places/photo_5199910673729657269_x.jpg
+  фото: media/places/photo_5199910673729657268_x.jpg
+  фото: media/places/photo_5199910673729657267_x.jpg
+  видео: не добавлено
+
+Родник на улице Железнодорожной (Волковыск)
+  фото: media/places/photo_5233602183905878713_x.jpg
+  фото: media/places/photo_5233602183905878714_x.jpg
+  фото: media/places/photo_5233602183905878712_x.jpg
+  видео: не добавлено
+
+Родник "Кремниевый" санатория «Пралеска»
+  фото: media/places/file-94d9693a33dc.jpg
+  фото: media/places/file-42e31c0de13b.webp
+  фото: media/places/volkovysk_119.jpg
+  фото: media/places/volkovysk_137.jpg
+  видео: не добавлено
+
+Родник "Дяки" в деревне Родники
+  фото: media/places/file-5ac56d8c62bf.jpg
+  видео: не добавлено
+
+Родник в деревне Новая Ятвезь
+  фото: media/places/photo_5233602183905878703_x.jpg
+  фото: media/places/photo_5233602183905878702_x.jpg
+  фото: media/places/photo_5233602183905878701_x.jpg
+  видео: не добавлено
+
+Река Волковыя
+  фото: media/places/file-cd05fbebe26b.jpg
+  фото: media/places/file-eaede4916561.jpg
+  фото: media/places/file-a4fc11574bb1.jpg
+  видео: не добавлено
+
+Водохранилище "Хатьковцы"
+  фото: media/places/1780220140764-gy3kfg.jpg
+  фото: media/places/OIP_7.webp
+  видео: https://youtu.be/aABgecNvM3E?si=Cvs5RXONfTKGQaUj
